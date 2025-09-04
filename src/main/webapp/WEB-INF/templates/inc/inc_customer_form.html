@@ -1,0 +1,41 @@
+
+<label for="lastname">Nom <span class="required">*</span></label>
+<input id="lastname" type="text" th:field="*{lastname}" maxlength="100" />
+<div class="error" th:if="${#fields.hasErrors('lastname')}" th:errors="*{lastname}"></div>
+<br />
+
+<label for="firstname">Prénom <span class="required">*</span></label>
+<input id="firstname" type="text" th:field="*{firstname}" maxlength="100" />
+<div class="error" th:if="${#fields.hasErrors('firstname')}" th:errors="*{firstname}"></div>
+<br />
+
+<label for="company">Entreprise <span class="required">*</span></label>
+<input id="company" type="text" th:field="*{company}" maxlength="200" />
+<div class="error" th:if="${#fields.hasErrors('company')}" th:errors="*{company}"></div>
+<br />
+
+<label for="phone">Téléphone <span class="required">*</span></label>
+<input id="phone" type="text" th:field="*{phone}" maxlength="15" />
+<div class="error" th:if="${#fields.hasErrors('phone')}" th:errors="*{phone}"></div>
+<br />
+
+<label for="mobile">Mobile <span class="required">*</span></label>
+<input id="mobile" type="text" th:field="*{mobile}" maxlength="15" />
+<div class="error" th:if="${#fields.hasErrors('mobile')}" th:errors="*{mobile}"></div>
+<br />
+
+<label for="mail">Adresse email <span class="required">*</span></label>
+<input id="mail" type="email" th:field="*{mail}" maxlength="255" />
+<div class="error" th:if="${#fields.hasErrors('mail')}" th:errors="*{mail}"></div>
+<br />
+
+<label for="notes">Notes </label>
+<textarea id="notes" th:field="*{notes}" maxlength="255" cols="60" rows="4"></textarea>
+<div class="error" th:if="${#fields.hasErrors('notes')}" th:errors="*{notes}"></div>
+<br />
+
+<label for="active">Actif </label>
+<input id="active" type="checkbox" th:field="*{active}" />
+<div class="error" th:if="${#fields.hasErrors('active')}" th:errors="*{active}"></div>
+<br />
+

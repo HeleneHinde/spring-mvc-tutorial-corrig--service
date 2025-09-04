@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8" />
+    <title>Création d'un client</title>
+    <link type="text/css" rel="stylesheet" th:href="@{/inc/style.css}" />
+</head>
+<body>
+    <div th:insert="inc/menu"></div>
+    <div>
+        <form th:action="@{/createCustomer}" th:object="${customerForm}" method="post" accept-charset="UTF-8">
+            <fieldset>
+                <legend>Informations client</legend>
+                <div th:replace="inc/inc_customer_form"></div>
+            </fieldset>
+            <button type="submit" class="submitButton">Valider</button>
+            <button type="reset" class="resetButton">Remettre à zéro</button>
+            <br/>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<!-- Fragment Thymeleaf pour le menu -->
+<div id="menu" th:fragment="menu">
+    <p th:if="${session.isAdmin}"><a th:href="@{/createCustomer}">Créer un nouveau client</a></p>
+    <p><a th:href="@{/listCustomers}">Voir les clients existants</a></p>
+    <p><a th:href="@{/logout}">Se déconnecter</a></p>
+</div>
